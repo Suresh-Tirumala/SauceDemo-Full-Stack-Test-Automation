@@ -1,0 +1,136 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.saucedemo:saucedemo-automation >-----------------
+[INFO] Building SauceDemo Full-Stack Test Automation 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ saucedemo-automation ---
+[INFO] Deleting D:\testing project\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ saucedemo-automation ---
+[INFO] skip non existing resourceDirectory D:\testing project\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ saucedemo-automation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 9 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ saucedemo-automation ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ saucedemo-automation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 7 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ saucedemo-automation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+...
+... TestNG 7.10.2 by CΘdric Beust (cedric@beust.com)
+...
+
+??? Test group starting: Login Tests ???
+mvn : [main] INFO io.githu
+b.bonigarcia.wdm.WebDriver
+Manager - Using 
+chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+At line:1 char:1
++ mvn clean test -f 
+pom.xml 
+--no-transfer-progress 
+2>&1 | Out-File -Fil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo        
+      : NotSpecified: ([  
+  main] INFO io....for    
+ Chrome 150):String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+[main] INFO io.github.boni
+garcia.wdm.online.Download
+er - Downloading https://s
+torage.googleapis.com/chro
+me-for-testing-public/150.
+0.7871.124/win64/chromedri
+ver-win64.zip
+[main] INFO io.github.boni
+garcia.wdm.online.Download
+er - Extracting driver 
+from compressed file 
+chromedriver-win64.zip
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:28:57 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:28:57 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+
+?  START : LoginTest#validLogin_shouldLandOnProductsPage
+?  PASS  : LoginTest#validLogin_shouldLandOnProductsPage
+
+??? Test group complete: Login Tests ???
+    Passed : 1  |  Failed : 0  |  Skipped : 0
+??? Test group starting: Product Tests ???
+
+??? Test group complete: Product Tests ???
+    Passed : 0  |  Failed : 0  |  Skipped : 0
+??? Test group starting: Cart Tests ???
+
+??? Test group complete: Cart Tests ???
+    Passed : 0  |  Failed : 0  |  Skipped : 0
+??? Test group starting: Checkout Tests ???
+
+??? Test group complete: Checkout Tests ???
+    Passed : 0  |  Failed : 0  |  Skipped : 0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 104.1 s -- in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:52 min
+[INFO] Finished at: 2026-08-08T19:29:00+05:30
+[INFO] ------------------------------------------------------------------------

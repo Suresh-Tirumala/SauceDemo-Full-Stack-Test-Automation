@@ -1,0 +1,28 @@
+# .gitignore — SauceDemo Test Automation Project
+
+# Maven build output
+target/
+
+# TestNG / Surefire output (check in HTML reports selectively)
+test-output/
+
+# Screenshots generated during test runs
+test-output/screenshots/
+
+# IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# WebDriverManager driver cache
+.cache/selenium/
+
+# Environment-specific overrides
+local.properties

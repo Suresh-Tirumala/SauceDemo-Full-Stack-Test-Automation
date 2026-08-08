@@ -1,0 +1,1170 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.saucedemo:saucedemo-automation >-----------------
+[INFO] Building SauceDemo Full-Stack Test Automation 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ saucedemo-automation ---
+[INFO] Deleting D:\testing project\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ saucedemo-automation ---
+[INFO] skip non existing resourceDirectory D:\testing project\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ saucedemo-automation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 9 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ saucedemo-automation ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ saucedemo-automation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ saucedemo-automation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+...
+... TestNG 7.10.2 by CΘdric Beust (cedric@beust.com)
+...
+
+??? Test group starting: Login Tests ???
+mvn : [main] INFO io.githu
+b.bonigarcia.wdm.WebDriver
+Manager - Using 
+chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+At line:1 char:1
++ mvn clean test -f 
+pom.xml 
+--no-transfer-progress 
+2>&1 | Out-File -Fil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo        
+      : NotSpecified: ([  
+  main] INFO io....for    
+ Chrome 150):String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:29 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:29 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-001: Valid login with standard_user lands on Products page
+?  PASS  : TC001_validLogin_shouldLandOnProductsPage
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:31 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:31 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-002: Wrong password shows correct error message
+?  PASS  : TC002_wrongPassword_shouldShowErrorMessage
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:33 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:33 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-003: Locked-out user is rejected with specific message
+?  PASS  : TC003_lockedOutUser_shouldShowLockedOutMessage
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:35 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:35 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-004: Empty username field shows 'Username is required' error
+?  PASS  : TC004_emptyUsername_shouldShowUsernameRequiredError
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:37 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:37 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-005: Empty password field shows 'Password is required' error
+?  PASS  : TC005_emptyPassword_shouldShowPasswordRequiredError
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:39 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:39 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : Data-driven: login with multiple credential pairs from CSV
+?  PASS  : dataDriverLogin_multipleCredentials
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:41 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:41 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : Data-driven: login with multiple credential pairs from CSV
+?  PASS  : dataDriverLogin_multipleCredentials
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:43 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:43 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : Data-driven: login with multiple credential pairs from CSV
+?  PASS  : dataDriverLogin_multipleCredentials
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:45 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:45 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : Data-driven: login with multiple credential pairs from CSV
+?  PASS  : dataDriverLogin_multipleCredentials
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:47 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:47 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : Data-driven: login with multiple credential pairs from CSV
+?  PASS  : dataDriverLogin_multipleCredentials
+
+??? Test group complete: Login Tests ???
+    Passed : 10  |  Failed : 0  |  Skipped : 0
+
+??? Test group starting: Product Tests ???
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:49 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:49 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-006: Products sorted alphabetically A to Z
+?  PASS  : TC006_sortAZ_firstProductShouldBeBackpack
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:52 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:52 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-007: Products sorted alphabetically Z to A
+?  PASS  : TC007_sortZA_firstProductShouldBeRedShirt
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:54 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:54 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-008: Products sorted by price ascending (lowest first)
+?  PASS  : TC008_sortPriceLowHigh_pricesShouldAscend
+
+??? Test group complete: Product Tests ???
+    Passed : 3  |  Failed : 0  |  Skipped : 0
+
+??? Test group starting: Cart Tests ???
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:48:57 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:48:57 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-009: Add single item to cart ù badge shows 1, item in cart
+?  PASS  : TC009_addSingleItem_cartShouldContainOneItem
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:49:00 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:49:00 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-010: Add three items to cart ù badge shows 3, all items in cart
+?  PASS  : TC010_addMultipleItems_cartShouldContainAllItems
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:49:04 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:49:04 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-011: Remove item from cart ù cart becomes empty
+?  FAIL  : TC011_removeItem_cartShouldBeEmpty
+   Reason : Expected condition failed: waiting for visibility of all elements located by By.className: inventory_item_name (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.187, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\sures\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63952}, goog:processID: 16304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63952/devtoo..., se:cdpVersion: 150.0.7871.187, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6249cd1acaebe4535f6e6e4e58206416
+[ScreenshotUtils] Screenshot saved: D:\testing project\test-output\screenshots\TC011_removeItem_cartShouldBeEmpty_20260808_194917_065.png
+
+??? Test group complete: Cart Tests ???
+    Passed : 2  |  Failed : 1  |  Skipped : 0
+
+??? Test group starting: Checkout Tests ???
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:49:18 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:49:18 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-012: Complete checkout flow with valid customer information
+?  FAIL  : TC012_validCheckout_shouldShowOrderConfirmation
+   Reason : Order confirmation page should show 'Thank you for your order!' expected [true] but found [false]
+[ScreenshotUtils] Screenshot saved: D:\testing project\test-output\screenshots\TC012_validCheckout_shouldShowOrderConfirmation_20260808_194930_038.png
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:49:32 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:49:32 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-013: Missing First Name shows 'First Name is required' error
+?  FAIL  : TC013_missingFirstName_shouldShowFirstNameError
+   Reason : Error banner should appear when First Name is missing expected [true] but found [false]
+[TestListener] Screenshot 
+skipped: invalid session 
+id
+Build info: version: 
+'4.21.0', revision: 
+'79ed462ef4'
+System info: os.name: 
+'Windows 11', os.arch: 
+'amd64', os.version: 
+'10.0', java.version: 
+'25.0.1'
+Driver info: org.openqa.se
+lenium.chrome.ChromeDriver
+Command: [aa1e292ad9e34c97
+9eb788345aafa62f, 
+screenshot {}]
+Capabilities 
+{acceptInsecureCerts: 
+false, browserName: 
+chrome, browserVersion: 
+150.0.7871.187, chrome: 
+{chromedriverVersion: 
+150.0.7871.124 
+(9261fd0a595..., 
+userDataDir: C:\Users\sure
+s\AppData\Loca...}, 
+fedcm:accounts: true, 
+goog:chromeOptions: 
+{debuggerAddress: 
+localhost:52114}, 
+goog:processID: 19704, 
+networkConnectionEnabled: 
+false, pageLoadStrategy: 
+normal, platformName: 
+windows, proxy: Proxy(), 
+se:cdp: ws://localhost:521
+14/devtoo..., 
+se:cdpVersion: 
+150.0.7871.187, 
+setWindowRect: true, stric
+tFileInteractability: 
+false, timeouts: 
+{implicit: 0, pageLoad: 
+300000, script: 30000}, 
+unhandledPromptBehavior: 
+dismiss and notify, webaut
+hn:extension:credBlob: 
+true, webauthn:extension:l
+argeBlob: true, webauthn:e
+xtension:minPinLength: 
+true, 
+webauthn:extension:prf: 
+true, webauthn:virtualAuth
+enticators: true}
+Session ID: aa1e292ad9e34c
+979eb788345aafa62f
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:49:40 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:49:40 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-014: Missing Last Name shows 'Last Name is required' error
+?  PASS  : TC014_missingLastName_shouldShowLastNameError
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Using chromedriver 
+150.0.7871.124 (resolved 
+driver for Chrome 150)
+[main] INFO io.github.boni
+garcia.wdm.WebDriverManage
+r - Exporting 
+webdriver.chrome.driver 
+as C:\Users\sures\.cache\s
+elenium\chromedriver\win64
+\150.0.7871.124\chromedriv
+er.exe
+Aug 08, 2026 7:49:43 PM or
+g.openqa.selenium.devtools
+.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find 
+CDP implementation 
+matching 150
+Aug 08, 2026 7:49:43 PM or
+g.openqa.selenium.chromium
+.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+150.0.7871.187. You may 
+need to include a 
+dependency on a specific 
+version of the CDP using 
+something similar to `org.
+seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of 
+the chromium-based 
+browser you're using and 
+the version number of the 
+artifact is the same as 
+Selenium's.
+?  START : TC-015: Missing Zip Code shows 'Postal Code is required' error
+?  FAIL  : TC015_missingZipCode_shouldShowZipCodeError
+   Reason : Error banner should appear when Zip Code is missing expected [true] but found [false]
+[ScreenshotUtils] Screenshot saved: D:\testing project\test-output\screenshots\TC015_missingZipCode_shouldShowZipCodeError_20260808_194955_370.png
+
+??? Test group complete: Checkout Tests ???
+    Passed : 1  |  Failed : 3  |  Skipped : 0
+
+[ERROR] Tests run: 20, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 88.15 s <<< FAILURE! -- in TestSuite
+[ERROR] com.saucedemo.tests.CartTest.TC011_removeItem_cartShouldBeEmpty -- Time elapsed: 11.51 s <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of all elements located by By.className: inventory_item_name (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.187, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\sures\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63952}, goog:processID: 16304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63952/devtoo..., se:cdpVersion: 150.0.7871.187, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6249cd1acaebe4535f6e6e4e58206416
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.saucedemo.pages.CartPage.getCartItemNames(CartPage.java:54)
+	at com.saucedemo.pages.CartPage.isItemInCart(CartPage.java:62)
+	at com.saucedemo.tests.CartTest.TC011_removeItem_cartShouldBeEmpty(CartTest.java:91)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[ERROR] com.saucedemo.tests.CheckoutTest.TC012_validCheckout_shouldShowOrderConfirmation -- Time elapsed: 10.64 s <<< FAILURE!
+java.lang.AssertionError: Order confirmation page should show 'Thank you for your order!' expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.saucedemo.tests.CheckoutTest.TC012_validCheckout_shouldShowOrderConfirmation(CheckoutTest.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[ERROR] com.saucedemo.tests.CheckoutTest.TC013_missingFirstName_shouldShowFirstNameError -- Time elapsed: 5.713 s <<< FAILURE!
+java.lang.AssertionError: Error banner should appear when First Name is missing expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.saucedemo.tests.CheckoutTest.TC013_missingFirstName_shouldShowFirstNameError(CheckoutTest.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[ERROR] com.saucedemo.tests.CheckoutTest.TC015_missingZipCode_shouldShowZipCodeError -- Time elapsed: 10.88 s <<< FAILURE!
+java.lang.AssertionError: Error banner should appear when Zip Code is missing expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.saucedemo.tests.CheckoutTest.TC015_missingZipCode_shouldShowZipCodeError(CheckoutTest.java:106)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   CartTest.TC011_removeItem_cartShouldBeEmpty:91 ╗ Timeout Expected condition failed: waiting for visibility of all elements located by By.className: inventory_item_name (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.187, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\sures\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63952}, goog:processID: 16304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63952/devtoo..., se:cdpVersion: 150.0.7871.187, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6249cd1acaebe4535f6e6e4e58206416
+[ERROR]   CheckoutTest.TC012_validCheckout_shouldShowOrderConfirmation:61 Order confirmation page should show 'Thank you for your order!' expected [true] but found [false]
+[ERROR]   CheckoutTest.TC013_missingFirstName_shouldShowFirstNameError:76 Error banner should appear when First Name is missing expected [true] but found [false]
+[ERROR]   CheckoutTest.TC015_missingZipCode_shouldShowZipCodeError:106 Error banner should appear when Zip Code is missing expected [true] but found [false]
+[INFO] 
+[ERROR] Tests run: 20, Failures: 4, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:31 min
+[INFO] Finished at: 2026-08-08T19:49:56+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project saucedemo-automation: There are test failures.
+[ERROR] 
+[ERROR] Please refer to D:\testing project\target\surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
